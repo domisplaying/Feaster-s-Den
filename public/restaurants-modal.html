@@ -1,0 +1,63 @@
+<div class="modal" id="restaurantModal" tabindex="-1" role="dialog"> <!--make sure id is restaurantModal-->
+    <div class="modal-dialog-scrollable" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="container">
+              <div class="row">
+                  <div class="col-3"></div>
+                  <div class="col-4" style="margin: 0%; padding: 0%;">
+                    <img onload="fetchReviews()" class="img-fluid img-thumbnail" src="" id="restaurantThumb" alt="Image where?">
+                  </div>
+                  <div class="col-2">
+                    <img class="img-fluid img-thumbnail2" src="" id="restaurantThumb2" alt="Image where?">
+                    <img class="img-fluid img-thumbnail3" src="" id="restaurantThumb3" alt="Image where?">
+                  </div>
+                  <div class="col-3">
+                    <p class="details-title" style="font-size: 40px;">Description</p>
+                    <p class="details-text" id="restaurantDescription" style="font-size: 12px;"></p>
+                  </div>
+              </div>
+              <div class="row">
+                <div class="col-3"></div>
+                <p class="details-title" id="restaurantTitle"></p>
+              </div>
+              <div class="row">
+                <div class="col-3"></div>
+                <p class="details-text" id="restaurantCuisines"></p> 
+                <p>&nbsp</p>
+                <p class="details-text" id="restaurantTypeOfRestaurant"></p> 
+              </div>
+              <div class="row">
+                <div class="col-3"></div>
+                <p class="details-text" id="restaurantRating"></p> 
+                <img class="restaurant-rating" src="images/star.jpg">
+              </div>
+              <div class="row">
+                <div class="col-3"></div>
+                <p class="details-text" id="restaurantLocation"></p> 
+              </div>
+              <div class="row">
+                <div class="col-3"></div>
+                <p class="details-text" id="restaurantOpeningHours"></p> 
+              </div>
+              <div class="row">
+                <div class="col-3"></div>
+                <p class="details-text" style="font-size: 12px;">Add to Favourites</p>
+              </div>
+              <div class="row">
+                <div class="col-3" id="addAReview">
+                </div>
+                <p class="details-title" style="font-size: 40px;">Reviews</p> 
+              </div>
+              <div class="row" id="reviewBody">
+              </div>
+          </div>
+        </div>
+      </div>
+    </div>
+</div>

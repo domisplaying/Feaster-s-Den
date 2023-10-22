@@ -1,0 +1,74 @@
+.navigation-container {
+    background-color: black;
+    /*background: linear-gradient(#ffca42, #ebb221, #d49d13,#de9f02)*/
+}
+.navigation-row {
+    height: 60px;
+}
+.navbar-right-side {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.navbar-title {
+    font-family: 'Lobster', cursive;
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    font-size: 50px;
+    color: #ebb221;
+}
+.logintext {
+    font-family: 'Andada Pro', serif;
+    font-size: 25px;
+    cursor: pointer;
+    color: #ebb221;
+}
+.nav-bar-images {
+    height: 35px;
+    width: 35px;
+}
+.restaurant-logo {
+    margin-top: 30px; 
+    margin-left: 40px; 
+    height: 80px; 
+    width: 80px;
+}
+body {
+    background: white;
+    background: linear-gradient(#e82a7f, #db146d, #c40c5e,#b80b58);
+    /* background: linear-gradient(#75309c, #693885,#503d59, #344561, #334f7a) */
+}
+.stick {
+    background-color: black;
+    border-radius: 15px;
+    position: absolute; 
+    top:160px; 
+    padding: 0px; 
+    margin: 10px;
+    width: 170px;
+}
+.stick-text {
+    margin: 10px;
+    padding: 0px;
+}
+.stick-title {
+    font-family: 'Andada Pro', serif;
+    text-align: center;
+    color: #ebb221;
+    margin: auto;
+    padding: auto;
+    font-size: 25px;
+}
+.stick-button {
+    border: 1px solid black;
+    border-radius: 5px;
+}
+.stick-slider {
+    margin: auto;
+    width: 150px;
+}
+/*All the close buttons */
+.close {
+    color: red; width: 100px; height: 100px;
+}

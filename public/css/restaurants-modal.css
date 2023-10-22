@@ -1,0 +1,61 @@
+.modal {
+  padding: 0 !important;
+}
+.modal .modal-dialog {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  margin: 0;
+}
+.modal .modal-content {
+  height: 100%;
+  border: 0;
+  border-radius: 0;
+}
+.modal .modal-body {
+  overflow-y: auto;
+}
+.add-a-review {
+  background-color: #db146d;
+  border: 2px solid black;
+  border-radius: 25px;
+  padding: 20px;
+  font-size: 20px;
+  text-align: center;
+  cursor: pointer;
+}
+.display-restaurant {
+  background: white; 
+  border: 2px solid black; 
+  border-radius:15px; height: 180px; 
+  padding-bottom: 2px;
+}
+.restaurant-thumb {
+  float:left; cursor:pointer; 
+  height: 7.8rem; width: 8.8rem; 
+  position: relative; right: 0rem; 
+  padding-right:1rem; padding-top:0.5rem;
+}
+.restaurant-rating {
+  width:20px; height:20px
+}
+.restaurant-title {
+  font-family: 'Andada Pro', serif;
+  font-size:15px;
+}
+.restaurant-type {
+  font-family: 'Lora', serif;
+  font-size:0.75rem; padding-top:0.5rem
+}
+.restaurant-rating-text {
+  font-family: 'Lora', serif;
+  font-size:0.75rem; float:right; margin-right:125px; margin-top:5px
+}
+.details-title {
+  font-family: 'Andada Pro', serif;
+  font-size: 30px;
+}
+.details-text {
+  font-family: 'Lora', serif;
+  font-size: 15px;
+}

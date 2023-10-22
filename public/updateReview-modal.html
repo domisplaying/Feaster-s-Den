@@ -1,0 +1,32 @@
+<div class="modal" id="updateReviewModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body" style="margin: auto;">
+            <div class="main_div">
+                <div class="title">Edit your review</div><br>
+                    <label for="editRating">Rating:</label>
+                    <img src="images/star.jpg" width="40px" height="45px">    
+                    <label for="editRating1">1.</label>
+                    <input type="radio" value="1" id="editRating1" name="editRating">
+                    <label for="editRating2">2.</label>
+                    <input type="radio" value="2" id="editRating2" name="editRating">  
+                    <label for="editRating3">3.</label>
+                    <input type="radio" value="3" id="editRating3" name="editRating">  
+                    <label for="editRating4">4.</label>
+                    <input type="radio" value="4" id="editRating4" name="editRating">  
+                    <label for="editRating5">5.</label>
+                    <input type="radio" value="5" id="editRating5" name="editRating">
+                <textarea id="editReview" name="editReview" rows="10" cols="38"></textarea><br><br>
+            <div class="input_box button">
+              <!--function is called in review.js-->
+              <input onclick="updateReview()" type="button" value="Edit Review">
+            </div>
+        </div>
+      </div>
+    </div>
+</div>

@@ -1,0 +1,47 @@
+<div class="stick">
+    <div class="stick-text">
+        <!--Class is not used-->
+        <p class="stick-title">Rating</p>
+        <input class="stick-slider" type="range" id="sortingRating" min="0" max="5"><br>
+        <!--Class is not used-->
+        <p class="stick-title">Cost</p>
+        <input class="stick-slider" type="range" id="sortingCost" min="0" max="5"><br>
+        
+        <p class="stick-title">Cuisines</p>
+        <div class="input_box button">
+            <input onclick="getCuisines(this)" item="American" type="button" value="American">
+        </div>
+        <div class="input_box button">
+            <input onclick="getCuisines(this)" item="Chinese" type="button" value="Chinese">
+        </div>
+        <div class="input_box button">
+            <input onclick="getCuisines(this)" item="Malay" type="button" value="Malay">
+        </div>
+        <div class="input_box button">
+            <input onclick="getCuisines(this)" item="Indian" type="button" value="Indian">
+        </div>
+        <div class="input_box button">
+            <input onclick="getCuisines(this)" item="Japanese" type="button" value="Japanese">
+        </div>
+        <br><p class="stick-title">Type of Restaurant</p>
+        <div class="input_box button">
+            <input onclick="getTypeOfRestaurant(this)" item="Fast Food" type="button" value="Fast Food">
+        </div>
+        <div class="input_box button">
+            <input onclick="getTypeOfRestaurant(this)" item="Causal Dining" type="button" value="Casual Dining">
+        </div>
+        <div class="input_box button">
+            <input onclick="getTypeOfRestaurant(this)" item="Fine Dining" type="button" value="Fine Dining">
+        </div>
+        <div class="input_box button">
+            <input onclick="getTypeOfRestaurant(this)" item="Cafe" type="button" value="Cafe">
+        </div>
+        <div class="input_box button">
+            <input onclick="getTypeOfRestaurant(this)" item="Delivery only" type="button" value="Delivery only">
+        </div>
+        <br>
+        <div class="input_box button">
+            <input style="color: #ebb221;" onclick="removeSorting()" type="button" value="Clear all sorting"><br><br>
+          </div>
+    </div>
+</div>

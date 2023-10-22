@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Feaster's Den</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Andada+Pro&family=Lobster&family=Lora&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/restaurants-modal.css">
+    <link rel="stylesheet" href="css/register.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+    
+    <div w3-include-html="top-navigation.html"></div>
+    
+    <div w3-include-html="sorting.html"></div>
+
+    <div class="container">
+        <div class="row" id="parent">
+            Retrieving restaurants from database... Please wait...<br><br>
+            If you are seeing this message for a long time, it is likely
+            that you have a JavaScript error. Troubleshoot your script by
+            using the browser console panel now. Please use either Firefox
+            or Chrome to render this webpage.
+        </div>
+        <div id="restaurantsTable" class="row"></div>
+    </div>
+    <div w3-include-html="restaurants-modal.html"></div>
+    <div w3-include-html="login-modal.html"></div>
+    <div w3-include-html="register-modal.html"></div>
+    <div w3-include-html="profile-modal.html"></div>
+    <div w3-include-html="delete-modal.html"></div>
+    <div w3-include-html="newReview-modal.html"></div>
+    <div w3-include-html="updateReview-modal.html"></div>
+    <div w3-include-html="forgetPassword-modal.html"></div>
+    <br><br>
+    <div w3-include-html=""></div>
+
+</body>
+<script src="https://www.w3schools.com/lib/w3.js"></script>
+<script>
+    w3.includeHTML();
+    </script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+    <script src="https://kit.fontawesome.com/86ec7c1143.js" ></script>
+    <script src="js/review.js"></script>
+    <script src="js/restaurant.js"></script>
+    <script src="js/login.js"></script>
+    <script src="js/register.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/sorting.js"></script>
+    <script src="js/forgetPassword.js"></script>
+
+</html>

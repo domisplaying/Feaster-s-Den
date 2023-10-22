@@ -1,0 +1,73 @@
+<div class="modal" id="profileModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="container register-container">
+            <div class="title">Update my profile</div>
+            <div class="content">
+              <form action="#">
+                <div class="user-details">
+                    <div class="input-box">
+                      <span class="details">Username</span>
+                      <input type="text" disabled id="updateUsername">
+                    </div>
+                    <div class="input-box">
+                        <span class="details">Mobile Number</span>
+                        <input type="text" id="updateMobileNumber">
+                    </div>
+                    <div class="input-box">
+                        <span class="details">Password</span>
+                        <input type="password" id="updatePassword" placeholder="New password required" required>
+                    </div>
+                    <div class="input-box">
+                        <span class="details">Email</span>
+                        <input type="text" id="updateEmail">
+                    </div>
+                    <div class="input-box">
+                        <span class="details">First Name</span>
+                        <input type="text" id="updateFirstName">
+                    </div>
+                    <div class="input-box">
+                        <span class="details">Last Name</span>
+                        <input type="text" id="updateLastName">
+                    </div>
+                    <div class="input-box">
+                      <span class="details">Address</span>
+                      <input type="text" id="updateAddress">
+                    </div>
+                    <div class="gender-details">
+                    <label for="gender" style="font-family: 'Lora', serif;">Gender:</label>
+                    <label for="Male" style="font-family: 'Lora', serif;">Male</label>
+                    <input type="radio" value="Male" id="updateGender1" name="gender">
+                    <label for="Female" style="font-family: 'Lora', serif;">Female</label>
+                    <input type="radio" value="Female" id="updateGender2" name="gender"><br><br>
+                    </div>
+                    <div class="profile_pic">
+                    <!--function is in login.js-->
+                    <label for="profile_picture" style="font-family: 'Lora', serif;">Profile Picture</label>
+                    <input id="profile_picture" type="file" onchange="encode()">
+                    <img style="width:40px" id="target">
+                    </div>
+                    <div class="input_box button">
+                      <!--function is in login.js-->
+                      <input onclick="updateMe()" type="button" value="Update"><br><br>
+                    </div>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <img class="nav-bar-images" data-toggle="modal" data-target="#deleteModal" src="images/delete-thrash.png" style="cursor: pointer;">
+          <div class="input_box button">
+            <!--function is in login.js-->
+            <input onclick="logOutAccount()" type="button" value="Log out">
+          </div>
+        </div>
+      </div>
+    </div>
+</div>

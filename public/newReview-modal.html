@@ -1,0 +1,32 @@
+<div class="modal" id="newReviewModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body" style="margin: auto;">
+          <div class="main_div">
+            <div class="title">Write a review</div><br>
+                <label for="addRating">Rating:</label>
+                <img src="images/star.jpg" width="40px" height="45px">    
+                <label for="addRating1">1.</label>
+                <input type="radio" value="1" id="addRating1" name="addRating">
+                <label for="addRating2">2.</label>
+                <input type="radio" value="2" id="addRating2" name="addRating">  
+                <label for="addRating3">3.</label>
+                <input type="radio" value="3" id="addRating3" name="addRating">  
+                <label for="addRating4">4.</label>
+                <input type="radio" value="4" id="addRating4" name="addRating">  
+                <label for="addRating5">5.</label>
+                <input type="radio" value="5" id="addRating5" name="addRating">
+            <textarea id="newReview" name="newReview" placeholder="Write something here..." rows="10" cols="38"></textarea><br><br>
+            <div class="input_box button">
+              <!--function is in the review.js-->
+              <input onclick="publishReview()" type="button" value="Publish">
+            </div>
+        </div>
+      </div>
+    </div>
+</div>
