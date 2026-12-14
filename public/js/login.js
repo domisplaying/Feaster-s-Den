@@ -4,7 +4,7 @@ function navbarRight() {
     if (token != null) {
         //if there is a user logged in this will be executed and displayed
         var loginUser = new XMLHttpRequest()
-        var path = "http://127.0.0.1:8080/userInfos/" + token
+        var path = "/userInfos/" + token
 
         loginUser.open("POST", path, true)
         loginUser.setRequestHeader("Content-Type", "application/json")
@@ -35,7 +35,7 @@ function loginMe() {
     //in the login modal when the user clicks login, this function will be called
     var loginUser = new XMLHttpRequest()
 
-    loginUser.open("POST", "http://127.0.0.1:8080/login", true)
+    loginUser.open("POST", "/login", true)
     loginUser.setRequestHeader("Content-Type", "application/json")
 
 
@@ -73,7 +73,7 @@ function showProfileDetails() {
     //It is called when the user clicks on his username on the top right of the screen (In the navbarRight function)
     var loggedInUser = sessionStorage.getItem("loggedInUser")
     var loginUser = new XMLHttpRequest()
-    var path = "http://127.0.0.1:8080/userInfos/" + loggedInUser
+    var path = "/userInfos/" + loggedInUser
 
     loginUser.open("POST", path, true)
     loginUser.setRequestHeader("Content-Type", "application/json")
@@ -119,9 +119,9 @@ function updateMe() {
     updateAccount.address = document.getElementById("updateAddress").value
     
     //if it is the default user profile picture
-    if (profile == "/images/default-user-picture.jpg") {
+    if (profile == "images/default-user-picture.jpg") {
         //it will put inside the same profile picture as if nothing is sent, it will be null
-        updateAccount.profile_picture = "/images/default-user-picture.jpg"
+        updateAccount.profile_picture = "images/default-user-picture.jpg"
     }
     else {
         //use the non default profile picture inside the profile picture src
@@ -129,7 +129,7 @@ function updateMe() {
     }
 
     //update the profile
-    var path = "http://127.0.0.1:8080/userInfos/" + loggedInUser
+    var path = "/userInfos/" + loggedInUser
     var updateUser = new XMLHttpRequest()
     updateUser.open("PUT", path, true)
     updateUser.setRequestHeader("Content-Type", "application/json")
@@ -146,7 +146,7 @@ function deleteAccount() {
     //gets the loggedIn userid and deletes the user
     var token = sessionStorage.getItem("loggedInUser")
     var deleteUser = new XMLHttpRequest()
-    var path = "http://127.0.0.1:8080/userInfos/" + token
+    var path = "/userInfos/" + token
     deleteUser.open("DELETE", path, true)
     alert("Your account has been successfully deleted")
     $('#deleteModal').modal('hide')

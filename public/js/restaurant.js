@@ -45,7 +45,7 @@ function displayRestaurants() {
                 <img class="restaurant-thumb"\
                 src="' + thumbnail + ' " alt="Image Where?" item="' + count + '" data-toggle="modal" data-target="#restaurantModal" onClick="showRestaurantDetails(this)">\
                 <p class="restaurant-title" item="' + count + '">' + title + '</p> <p class="restaurant-type" item="' + count + '">' + typeOfRestaurant + '</p>\
-                <img class="restaurant-rating" src="/images/star.jpg">\
+                <img class="restaurant-rating" src="images/star.jpg">\
                 <p class="restaurant-rating-text" item="' + count + '">' + rating + ' rating</p></div>'
 
                 table.insertAdjacentHTML('beforeend', cell)
@@ -76,7 +76,7 @@ function displayRestaurants() {
                 <img class="restaurant-thumb"\
                 src="' + thumbnail + ' " alt="Image Where?" item="' + count + '" data-toggle="modal" data-target="#restaurantModal" onClick="showRestaurantDetails(this)">\
                 <p class="restaurant-title" item="' + count + '">' + title + '</p> <p class="restaurant-type" item="' + count + '">' + typeOfRestaurant + '</p>\
-                <img class="restaurant-rating" src="/images/star.jpg">\
+                <img class="restaurant-rating" src="images/star.jpg">\
                 <p class="restaurant-rating-text" item="' + count + '">' + rating + ' rating</p></div>'
 
                 table.insertAdjacentHTML('beforeend', cell)
@@ -107,7 +107,7 @@ function displayRestaurants() {
                 <img class="restaurant-thumb"\
                 src="' + thumbnail + ' " alt="Image Where?" item="' + count + '" data-toggle="modal" data-target="#restaurantModal" onClick="showRestaurantDetails(this)">\
                 <p class="restaurant-title" item="' + count + '">' + title + '</p> <p class="restaurant-type" item="' + count + '">' + typeOfRestaurant + '</p>\
-                <img class="restaurant-rating" src="/images/star.jpg">\
+                <img class="restaurant-rating" src="images/star.jpg">\
                 <p class="restaurant-rating-text" item="' + count + '">' + rating + ' rating</p></div>'
 
                 table.insertAdjacentHTML('beforeend', cell)
@@ -132,7 +132,7 @@ function displayRestaurants() {
             <img class="restaurant-thumb"\
             src="' + thumbnail + ' " alt="Image Where?" item="' + count + '" data-toggle="modal" data-target="#restaurantModal" onClick="showRestaurantDetails(this)">\
             <p class="restaurant-title" item="' + count + '">' + title + '</p> <p class="restaurant-type" item="' + count + '">' + typeOfRestaurant + '</p>\
-            <img class="restaurant-rating" src="/images/star.jpg">\
+            <img class="restaurant-rating" src="images/star.jpg">\
             <p class="restaurant-rating-text" item="' + count + '">' + rating + ' rating</p></div>'
             table.insertAdjacentHTML('beforeend', cell)
             restaurantCount++;

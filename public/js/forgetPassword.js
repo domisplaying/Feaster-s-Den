@@ -3,7 +3,7 @@ function emailLink() {
     //call in the checkForgetCredentials from userInfoController
     var forgetUser = new XMLHttpRequest()
 
-    forgetUser.open("POST", "http://127.0.0.1:8080/check", true)
+    forgetUser.open("POST", "/check", true)
     forgetUser.setRequestHeader("Content-Type", "application/json")
 
 
@@ -17,7 +17,7 @@ function emailLink() {
         if (check==true) {
             //send a link to the email given
             var emailUser = new XMLHttpRequest()
-            emailUser.open("POST", "http://127.0.0.1:8080/email", true)
+            emailUser.open("POST", "/email", true)
             emailUser.setRequestHeader("Content-Type", "application/json")
             var sendEmail = new Object()
             sendEmail.email_address = document.getElementById("forgetEmail").value
@@ -42,7 +42,7 @@ function resetMe() {
     sendNew.password = newPassword
     
     var passwordReset = new XMLHttpRequest()
-    var path = "http://127.0.0.1:8080/reset/" + newUsername
+    var path = "/reset/" + newUsername
     passwordReset.open("PUT", path, true)
     passwordReset.setRequestHeader("Content-Type", "application/json")
     passwordReset.send(JSON.stringify(sendNew))

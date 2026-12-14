@@ -20,11 +20,11 @@ function registerMe() {
         newUser.gender = document.getElementById("registerGender2").value
     }
     //New user will be registered with the default profile picture
-    newUser.profile_picture = "/images/default-user-picture.jpg"
+    newUser.profile_picture = "images/default-user-picture.jpg"
     newUser.address = document.getElementById("registerAddress").value
     var resgisterUser = new XMLHttpRequest()
 
-    resgisterUser.open("POST", "http://127.0.0.1:8080/userInfos", true)
+    resgisterUser.open("POST", "/userInfos", true)
     resgisterUser.setRequestHeader("Content-Type", "application/json")
 
     resgisterUser.send(JSON.stringify(newUser))

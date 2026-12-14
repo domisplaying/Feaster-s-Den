@@ -1,7 +1,7 @@
 function getCuisines(element) {
     var selectedCuisine = element.getAttribute("item")
     var request = new XMLHttpRequest()
-    var path = "http://127.0.0.1:8080/cuisines/" + selectedCuisine
+    var path = "/cuisines/" + selectedCuisine
     request.open('GET', path, true )
     request.onload = function() {
         //variable below used for storing all the restauants that are going to be displayed by the selected cuisine
@@ -22,7 +22,7 @@ function getCuisines(element) {
 function getTypeOfRestaurant(element) {
     var selectedTypeOfRestaurant = element.getAttribute("item")
     var request = new XMLHttpRequest()
-    var path = "http://127.0.0.1:8080/type/" + selectedTypeOfRestaurant
+    var path = "/type/" + selectedTypeOfRestaurant
     request.open('GET', path, true )
     request.onload = function() {
         //variable below used for storing all the restauants that are going to be displayed by the selected restaurant type

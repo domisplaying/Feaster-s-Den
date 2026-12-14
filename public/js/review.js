@@ -114,7 +114,7 @@ function publishReview() {
     }
     var newReview = new XMLHttpRequest()
 
-    newReview.open("POST", "http://127.0.0.1:8080/reviews", true)
+    newReview.open("POST", "/reviews", true)
     newReview.setRequestHeader("Content-Type", "application/json")
 
     newReview.send(JSON.stringify(review))
@@ -163,7 +163,7 @@ function updateReview() {
     }
 
 
-    var path = "http://127.0.0.1:8080/reviews/" + selectedReviewArray
+    var path = "/reviews/" + selectedReviewArray
     var updateReview = new XMLHttpRequest()
     updateReview.open("PUT", path, true)
     updateReview.setRequestHeader("Content-Type", "application/json")
@@ -181,7 +181,7 @@ function deleteReview(element) {
     if (response == true) {
         var reviewSelected = element.getAttribute("item")
         var deleteReview = new XMLHttpRequest()
-        var path = "http://127.0.0.1:8080/reviews/" + reviewSelected
+        var path = "/reviews/" + reviewSelected
         deleteReview.open("DELETE", path, true)
         deleteReview.send()
         alert("Your review has been deleted")
