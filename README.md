@@ -2,6 +2,8 @@
 
 A full-stack restaurant discovery and review web application where users can browse eateries, filter by cuisine or dining type, read ratings, create accounts, and publish or edit reviews.
 
+**Live Demo:** [https://feasters-den.onrender.com/](https://feasters-den.onrender.com/)
+
 > **Embedded Demo Database:** When `MYSQL_HOST` is not configured, [`db-connections.js`](db-connections.js) automatically boots an embedded **SQLite (`sql.js`)** database pre-seeded with 19 Singapore restaurants, sample reviews, and a demo account so the app runs cleanly out of the box.
 
 ## Context
